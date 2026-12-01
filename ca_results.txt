@@ -1,0 +1,8 @@
+CULTURAL ALGORITHM RESULTS
+Number of stores: 20
+Number of runs: 30
+Best position: (40.9075, 44.5870)
+Best distance: 765.4094
+Average distance: 765.4094
+Standard deviation: 0.0000
+Execution time: 20.8787 seconds
